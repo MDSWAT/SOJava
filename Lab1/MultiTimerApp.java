@@ -11,7 +11,7 @@ import javax.swing.SwingUtilities;
 public class MultiTimerApp {
     public static void main(String[] args) {
         // Interfața: o fereastră cu un text care se schimbă
-        JFrame frame = new JFrame("Laborator 1 - Timere");
+        JFrame frame = new JFrame("Timer");
         JLabel label = new JLabel("Start...", SwingConstants.CENTER);
         label.setFont(new Font("Arial", Font.BOLD, 22));
         frame.add(label);
