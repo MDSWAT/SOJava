@@ -53,6 +53,7 @@ public class MultiTimerApp {
                 SwingUtilities.invokeLater(() -> label.setText("Tick " + n));
                 if (n >= 15) {
                     t3.cancel();
+                    SwingUtilities.invokeLater(() -> frame.dispose());
                 }
             }
         }, 0, 1000);
