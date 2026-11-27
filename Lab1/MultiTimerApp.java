@@ -23,7 +23,7 @@ public class MultiTimerApp {
         Timer t1 = new Timer();
         t1.schedule(new TimerTask() {
             public void run() {
-                System.out.println("Au trecut 5 secunde ( Timer 1 )");
+                System.out.println("Au trecut 5 secunde ( Timer 1 )"); // Timer 1: se executa o singura data
                 SwingUtilities.invokeLater(() -> label.setText("Au trecut 5 secunde"));
                 t1.cancel();
             }
